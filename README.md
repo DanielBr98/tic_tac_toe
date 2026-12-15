@@ -1,7 +1,7 @@
 <h1 align="center">
     Tic Tac Toe
 </h1>
-<p align="center">#️⃣ Tic-tac-toe to play with friends.</p>
+<p align="center">#️⃣ Tic Tac Toe to play with friends.</p>
 
 <p align="center">
  <a href="#prerequisites">Prerequisites</a> • 
